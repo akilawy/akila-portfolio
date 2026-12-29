@@ -1,3 +1,4 @@
+import profileImage from "../assets/portfolio.jpeg";
 
 function Hero() {
   return (
@@ -46,23 +47,23 @@ function Hero() {
       {/* RIGHT OCEAN VISUAL */}
       <div className="hero-art">
 
-         <div className="profile-frame">
-           <img
-             src="/src/assets/portfolio.jpeg"
-             alt="Akila"
-             className="profile-image"
-           />
+        <div className="profile-frame">
+          <img
+            src={profileImage}
+            alt="Akila"
+            className="profile-image"
+          />
         </div>
 
       </div>
 
-        <div className="floating-star star-one">✦</div>
-        <div className="floating-star star-two">✧</div>
-        <div className="floating-star star-three">✦</div>
+      <div className="floating-star star-one">✦</div>
+      <div className="floating-star star-two">✧</div>
+      <div className="floating-star star-three">✦</div>
 
-        <div className="floating-text">
-          MADE WITH CURIOSITY ♡
-        </div>
+      <div className="floating-text">
+        MADE WITH CURIOSITY ♡
+      </div>
 
 
     </section>
